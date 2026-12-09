@@ -1,0 +1,1 @@
+Reproduce the bug, shrink it to the smallest failing case, log actual values instead of assumptions, and change one thing at a time—a fix you can't explain just moves it.
